@@ -6,15 +6,13 @@
 
 ## 安装
 
-在已安装 DSH CLI 的环境运行，直接从 GitHub Release 安装预构建包：
+在已安装 DSH CLI 的环境运行：
 
 ```sh
-dsh plugin add https://github.com/imoowi/dsh-overtime-calculator/releases/download/v1.0.0/dsh-overtime-calculator-1.0.0.tgz
+dsh plugin add dsh-overtime-calculator
 ```
 
-也可以在 DSH 的插件管理器中填写同一个 `.tgz` 地址。插件要求 DSH `0.3.x`（对应 `engines.dsh: ^0.3.0-rc.4`）。
-
-这个版本也准备了 npm 包名 `dsh-overtime-calculator`；npm 发布后，也可以直接运行 `dsh plugin add dsh-overtime-calculator`。
+也可以在 DSH 的插件页添加 npm 包 `dsh-overtime-calculator`，或从 [v1.0.0 GitHub Release](https://github.com/imoowi/dsh-overtime-calculator/releases/tag/v1.0.0) 安装预构建的 `.tgz`。插件要求 DSH `0.3.x`（对应 `engines.dsh: ^0.3.0-rc.4`）。
 
 ## 怎么用
 
@@ -58,18 +56,23 @@ ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" node test/tool-schema-check.mjs
 - `index.js`：注册 `calculate_overtime` Host 工具。
 - `client.js`：侧栏入口、计算器页面与移动加班计二维码。
 - `icon.svg`：插件图标（插件管理器使用）。
-- `assets/wechat-qr-28a3dc2d8e08.jpg`：「灰灰加班计」微信小程序码。
 - `locale/`：中英文插件元数据。
+
+### 移动加班计
+
+![灰灰加班计微信小程序码](assets/wechat-qr-28a3dc2d8e08.jpg)
+
+微信扫一扫，打开「灰灰加班计」小程序。
 
 ## English
 
 An overtime-pay estimator for DeepSeek Harness. Open **Overtime calculator** from the left sidebar, enter a `HH:mm` time range or a duration, your base hourly wage, and an overtime type; the estimate updates live. It also registers the agent-facing `calculate_overtime` tool and shows the 灰灰加班计 WeChat mini-program code in the right column.
 
 ```sh
-dsh plugin add https://github.com/imoowi/dsh-overtime-calculator/releases/download/v1.0.0/dsh-overtime-calculator-1.0.0.tgz
+dsh plugin add dsh-overtime-calculator
 ```
 
-The npm name is `dsh-overtime-calculator` for when the registry publication is available. Requires DSH 0.3.x. It is an estimate only: it does not read or write overtime records, does not persist calculator inputs, and result amounts should be checked against your employer's payroll rules.
+The [v1.0.0 GitHub Release](https://github.com/imoowi/dsh-overtime-calculator/releases/tag/v1.0.0) also carries a prebuilt `.tgz`. Requires DSH 0.3.x. It is an estimate only: it does not read or write overtime records, does not persist calculator inputs, and result amounts should be checked against your employer's payroll rules.
 
 ## License
 
