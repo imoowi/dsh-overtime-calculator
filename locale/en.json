@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Overtime calculator",
+    "description": "Open Overtime calculator from the left sidebar to estimate overtime pay from a time range or duration, base hourly wage, and overtime type. Default multipliers follow the 加班计 mini-program: weekday 1.5, weekend 2, public holiday 3, overnight 2.5 — or enter a custom rate. Directly below the result card in the right column, the 灰灰加班计 WeChat mini-program code is shown at the same width with an Overtime on mobile caption. It never reads or writes real overtime records, and the calculator page does not save its inputs. Agents can also call the calculate_overtime tool, which uses the same formula."
+  }
+}

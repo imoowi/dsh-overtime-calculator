@@ -1,0 +1,27 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="otcalc-clock-face" x1="8" y1="9" x2="25" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8954" />
+      <stop offset="1" stop-color="#E84E29" />
+    </linearGradient>
+    <linearGradient id="otcalc-clock-coin" x1="23" y1="23" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34B7A6" />
+      <stop offset="1" stop-color="#137C81" />
+    </linearGradient>
+    <mask id="otcalc-clock-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="#FFFFFF" />
+      <circle cx="27.1" cy="27.1" r="6.8" fill="#000000" />
+    </mask>
+  </defs>
+
+  <g mask="url(#otcalc-clock-cutout)">
+    <path d="M16.5 4.7V7.2" stroke="url(#otcalc-clock-face)" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="16.5" cy="17.5" r="10.4" fill="url(#otcalc-clock-face)" fill-opacity="0.13" stroke="url(#otcalc-clock-face)" stroke-width="2.4" />
+    <path d="M16.5 11.1V17.5" stroke="url(#otcalc-clock-face)" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M16.5 17.5H11.9" stroke="url(#otcalc-clock-face)" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="16.5" cy="17.5" r="1.5" fill="url(#otcalc-clock-face)" />
+  </g>
+
+  <circle cx="27.1" cy="27.1" r="5.65" fill="url(#otcalc-clock-coin)" />
+  <path d="M24.55 24.2L27.1 26.85L29.65 24.2M27.1 26.85V30.15M24.85 27.85H29.35M24.85 29.25H29.35" stroke="#FFFFFF" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

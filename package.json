@@ -1,0 +1,59 @@
+{
+  "name": "dsh-overtime-calculator",
+  "version": "1.0.0",
+  "description": "Overtime pay calculator for DeepSeek Harness: sidebar page, agent tool, and WeChat mini-program QR code.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "overtime",
+    "calculator",
+    "wechat-mini-program"
+  ],
+  "homepage": "https://github.com/imoowi/dsh-overtime-calculator#readme",
+  "bugs": {
+    "url": "https://github.com/imoowi/dsh-overtime-calculator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imoowi/dsh-overtime-calculator.git"
+  },
+  "license": "MIT",
+  "author": "imoowi",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/core.test.mjs && node test/client-smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.js",
+    "core.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
